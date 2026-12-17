@@ -17,6 +17,7 @@ import (
 	"github.com/04mg/caw/internal/quota"
 	_ "github.com/04mg/caw/internal/quota/providers"
 	"github.com/04mg/caw/internal/state"
+	"github.com/04mg/caw/internal/sysstats"
 	"github.com/04mg/caw/internal/terminal"
 	"github.com/04mg/caw/internal/terminalmedia"
 	"github.com/04mg/caw/internal/version"
@@ -88,6 +89,7 @@ func (s *Server) Handler() http.Handler {
 	terminal.Register(api, s.store, &ws.TerminalUpgrader)
 	agent.Register(api)
 	workspace.Register(api)
+	sysstats.Register(api)
 	version.Register(api)
 
 	mux.Handle("/api/", http.StripPrefix("/api", api))
