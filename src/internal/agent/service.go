@@ -29,6 +29,7 @@ func (s *Service) ListAgents() []Info {
 		{ID: "fx", Label: "Fx", Cmd: []string{"fx"}},
 		{ID: "cdp", Label: "CDP", Cmd: []string{"agent-cdp"}},
 		{ID: "agent-reach", Label: "Agent Reach", Cmd: []string{"agent-reach"}},
+		{ID: "freebuff", Label: "Freebuff", Cmd: []string{"freebuff", "--continue"}},
 	}
 	available := []Info{}
 	for _, a := range agentsList {

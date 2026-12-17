@@ -4,6 +4,7 @@ import { PiIcon } from '../components/PiIcon'
 import { OmpIcon } from '../components/OmpIcon'
 import { CommandCodeIcon } from '../components/CommandCodeIcon'
 import { FxIcon } from '../components/FxIcon'
+import { FreebuffIcon } from '../components/FreebuffIcon'
 import { ClaudeIcon } from '../components/ClaudeIcon'
 import { CodexIcon } from '../components/CodexIcon'
 import { GithubCopilotIcon } from '../components/GithubCopilotIcon'
@@ -91,5 +92,11 @@ export const agentTypes: Record<string, AgentType> = {
     label: 'Agent Reach',
     cmd: ['agent-reach'],
     icon: Globe,
+  },
+  freebuff: {
+    id: 'freebuff',
+    label: 'Freebuff',
+    cmd: ['freebuff', '--continue'],
+    icon: FreebuffIcon,
   },
 }
