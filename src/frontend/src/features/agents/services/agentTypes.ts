@@ -1,4 +1,4 @@
-import { Terminal } from 'lucide-react'
+import { Terminal, Globe } from 'lucide-react'
 import { type AgentType } from '../types'
 import { PiIcon } from '../components/PiIcon'
 import { OmpIcon } from '../components/OmpIcon'
@@ -79,5 +79,11 @@ export const agentTypes: Record<string, AgentType> = {
     label: 'Fx',
     cmd: ['fx'],
     icon: FxIcon,
+  },
+  'agent-reach': {
+    id: 'agent-reach',
+    label: 'Agent Reach',
+    cmd: ['agent-reach'],
+    icon: Globe,
   },
 }
